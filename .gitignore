@@ -1,0 +1,19 @@
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Uploaded student files and local databases
+/uploads/
+*.sql
+*.sqlite
+*.sqlite-*
+*.db
+*.db-*
+
+# Runtime and editor files
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
