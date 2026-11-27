@@ -11,6 +11,20 @@
 *.db
 *.db-*
 
+# Ignore unused AdminLTE demos; keep only assets referenced by the app
+/_plantilla/*
+!/_plantilla/assets/
+/_plantilla/assets/*
+!/_plantilla/assets/img/
+/_plantilla/assets/img/*
+!/_plantilla/assets/img/AdminLTELogo.png
+!/_plantilla/css/
+/_plantilla/css/*
+!/_plantilla/css/adminlte.css
+!/_plantilla/js/
+/_plantilla/js/*
+!/_plantilla/js/adminlte.js
+
 # Runtime and editor files
 *.log
 .DS_Store
